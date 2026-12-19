@@ -45,3 +45,4 @@ def test_interknow_shims_non_circular_and_scrubbed():
     for text in (recall, compound):
         assert "deprecated" in text.lower()
         assert "intersense" not in text.lower()
+        assert "qmd:vsearch" not in text

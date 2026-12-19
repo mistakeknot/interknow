@@ -13,4 +13,4 @@ description: Deprecated compatibility shim redirecting to intermem:aleph-memory 
 
 ## Minimal Inline Fallback
 
-Search `docs/solutions/` first via `qmd:vsearch` (or keyword scan excluding `archive/` and meta-docs), fall back to `${CLAUDE_PLUGIN_ROOT}/config/knowledge/*.md` only if empty, and rank top 5 matches by recency (`lastConfirmed`) and `provenance: independent`.
+Search `docs/solutions/` first via qmd MCP `query` (`searches`, `collections`, `limit`); on any qmd error, absence, or empty result, keyword-scan `docs/solutions/**/*.md` (excluding `archive/` and meta-docs), fall back to `${CLAUDE_PLUGIN_ROOT}/config/knowledge/*.md` only if empty, and rank top 5 matches by recency (`lastConfirmed`) and `provenance: independent`.
