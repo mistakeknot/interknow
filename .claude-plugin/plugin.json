@@ -1,6 +1,6 @@
 {
   "name": "interknow",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "Knowledge compounding — durable pattern repository with provenance tracking, temporal decay, and semantic retrieval via qmd.",
   "author": {
     "name": "mistakeknot"
